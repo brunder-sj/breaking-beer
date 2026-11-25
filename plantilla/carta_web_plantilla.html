@@ -480,7 +480,14 @@ body.searching .fam{ display:block }
 .live b i{ font-style:normal; color:var(--gold-2) }
 .live p{ font:400 .88rem/1.5 var(--type); color:rgba(246,240,226,.86); max-width:44ch }
 @media (prefers-reduced-motion:reduce){ .stamp{ animation:none } }
-</style>
+
+/* ══════════ AUSPICIO ══════════ */
+.ausp{ display:inline-flex; align-items:center; gap:12px; margin-top:16px; padding:9px 18px 9px 16px; border-radius:99px; background:rgba(10,18,14,.5); box-shadow:inset 0 0 0 1px rgba(246,240,226,.24); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px) }
+.ausp small{ font:600 .64rem/1 var(--txt); letter-spacing:.12em; text-transform:uppercase; color:rgba(246,240,226,.78) }
+.ausp img{ display:block; height:38px; width:auto }
+.ausp img.brahma{ height:22px }
+.hero-in .ausp{ align-self:center }
+.foot-in .ausp{ margin-top:26px }
 </head>
 <body>
 <noscript><p style="padding:40px 20px;text-align:center">Para ver la carta de Breaking Beer activá JavaScript en tu navegador.</p></noscript>
@@ -497,6 +504,7 @@ body.searching .fam{ display:block }
     </div>
     <p class="hero-tag"><span>El maldito · Bar cultural</span><span class="sep"> · </span><span>La excusa perfecta</span></p>
     <div class="stamp" aria-label="Rock nacional en vivo">Rock nacional<br>en vivo</div>
+    <div class="ausp"><img class="brahma" src="img/brahma.png" alt="Brahma"></div>
     <div class="hero-cta">
       <a class="btn gold" href="#envasadas" data-go>Cervezas</a>
       <a class="btn glass" href="#promos" data-go>Ver promos</a>
@@ -644,6 +652,7 @@ body.searching .fam{ display:block }
       <a class="btn glass" href="https://wa.me/5492645855023" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn glass" href="https://maps.app.goo.gl/WXDzmFRRKFVxtKYg9" target="_blank" rel="noopener">Cómo llegar</a>
     </div>
+    <div class="ausp"><img class="brahma" src="img/brahma.png" alt="Brahma"></div>
     <div class="deliv">
       <p>También encontranos en</p>
       <div class="deliv-row">
@@ -714,8 +723,7 @@ const BURGERS=[
  {n:"Especial", p:"{{P:Hamburguesa Especial}}", d:"Jamón cocido, mozzarella derretida y huevo omelette, con mostaza y barbacoa."},
  {n:"Mac de la Casa", p:"{{P:Mac Brunder}}", d:"Lechuga, cheddar, cebolla, pepinos y salsa Big Mac."},
  {n:"Clásica", p:"{{P:Hamburguesa Clasica}}", d:"Lechuga, tomate, mostaza y barbacoa. La de toda la vida."},
- {n:"Cheese Burger", p:"{{P:Chesse Burger}}", d:"Cheddar fundido, tomate y mayonesa casera."},
- {n:"Vegetariana", p:"{{P:Hamburguesa Vegetariana}}", d:"Medallón a base de vegetales, bien sazonado y jugoso."}
+ {n:"Cheese Burger", p:"{{P:Chesse Burger}}", d:"Cheddar fundido, tomate y mayonesa casera."}
 ];
 const PACHATAS=[
  {n:"De la Casa", star:1, feat:1, tag:"La insignia", p:"{{P:Pachata Brunder}}", d:"Bifes de ternera, panceta ahumada, cebolla caramelizada, mozzarella y huevo omelette."},
